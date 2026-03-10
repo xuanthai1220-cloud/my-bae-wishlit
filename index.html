@@ -8,16 +8,50 @@
   <meta name="CocoaVersion" content="2685.4">
   <style type="text/css">
     p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 13.0px Courier; font-kerning: none; color: #130095; -webkit-text-stroke: 0px #130095}
   </style>
 </head>
 <body>
 <p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html&gt;</p>
+<p class="p1">&lt;html lang="vi"&gt;</p>
 <p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Website cua toi&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Gửi yêu thương ❤️&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>body { font-family: 'Arial', sans-serif; background-color: #fff0f5; text-align: center; padding: 50px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.container { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); display: inline-block; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>h1 { color: #ff4d6d; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>input { width: 80%; padding: 10px; margin: 20px 0; border: 2px solid #ffb3c1; border-radius: 10px; outline: none; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button { background-color: #ff4d6d; color: white; border: none; padding: 10px 20px; border-radius: 10px; cursor: pointer; font-size: 16px; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>button:hover { background-color: #c9184a; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>#message { margin-top: 15px; color: green; display: none; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
 <p class="p1">&lt;/head&gt;</p>
 <p class="p1">&lt;body&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Chào mừng bạn đến với website chạy trên GitHub Pages!&lt;/h1&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Tặng Em Cả Thế Giới 🎁&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Em thích món quà gì cứ nói với anh nhé!&lt;/p&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;form id="giftForm" action="https://docs.google.com/forms/d/e/YOUR_FORM_ID/formResponse" method="POST" target="hidden_iframe"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;input type="text" name="entry.<span class="s1">531271590</span> placeholder="Ví dụ: Một bó hoa hồng..." required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button type="submit"&gt;Gửi cho Anh ❤️&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/form&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="message"&gt;Đã gửi thành công! Anh biết rồi nhaaa 🥰&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"&gt;避&lt;/iframe&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('giftForm').onsubmit = function() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('message').style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.reset(); // Xóa nội dung sau khi gửi</p>
+<p class="p1"><span class="Apple-converted-space">    </span>};</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p2"><br></p>
 <p class="p1">&lt;/body&gt;</p>
 <p class="p1">&lt;/html&gt;</p>
 </body>
